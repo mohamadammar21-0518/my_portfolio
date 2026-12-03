@@ -72,6 +72,17 @@ export default function ProjectDetail({ project, onClose, onSelect }: Props) {
               <div><span>Stage</span><strong>{project.status}</strong><small>{project.date}</small></div>
               <div><span>Technical focus</span><strong>{project.focus}</strong></div>
             </div>
+              <section className="case-section case-evidence">
+                <h3><span>06</span>Project evidence</h3>
+                <div>
+                  {!project.repoUrl && !project.liveUrl && <p className="detail-evidence-note">{project.slug === 'aquasense' ? 'Explore the team’s Hult Prize recognition certificate.' : 'A public repository and live demo are not currently linked for this project.'}</p>}
+                  <div className="detail-links">
+                    {project.slug === 'aquasense' && <a className="button" href="/images/hult-prize-certificate.jpg" target="_blank" rel="noreferrer">Hult Prize certificate <Arrow /></a>}
+                    {project.liveUrl && <a className="button" href={project.liveUrl} target="_blank" rel="noreferrer">Live application <Arrow /></a>}
+                    {project.repoUrl && <a className="plain-link" href={project.repoUrl} target="_blank" rel="noreferrer">Source code <Arrow /></a>}
+                  </div>
+                </div>
+              </section>
             <div className="case-study">
               {[
                 ['01', 'Problem', project.problem],
@@ -85,17 +96,7 @@ export default function ProjectDetail({ project, onClose, onSelect }: Props) {
                 <h3><span>05</span>Technology stack</h3>
                 <div className="case-stack">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
               </section>
-              <section className="case-section case-evidence">
-                <h3><span>06</span>Project evidence</h3>
-                <div>
-                  {!project.repoUrl && <p className="detail-evidence-note">{project.slug === 'aquasense' ? 'Explore the team’s Hult Prize recognition certificate.' : 'A public repository and live demo are not currently linked for this project.'}</p>}
-                  <div className="detail-links">
-                    {project.slug === 'aquasense' && <a className="button" href="/images/hult-prize-certificate.jpg" target="_blank" rel="noreferrer">Hult Prize certificate <Arrow /></a>}
-                    {project.liveUrl && <a className="button" href={project.liveUrl} target="_blank" rel="noreferrer">Live application <Arrow /></a>}
-                    {project.repoUrl && <a className="plain-link" href={project.repoUrl} target="_blank" rel="noreferrer">Source code <Arrow /></a>}
-                  </div>
-                </div>
-              </section>
+
             </div>
 
             {/* Artwork */}

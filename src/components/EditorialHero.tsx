@@ -26,13 +26,13 @@ export default function EditorialHero() {
     </motion.div>
     <div className="reference-shade" />
     <div className="hero-meta">
-      <p>Data Science Undergraduate<br /><span>Data Science · AI · Web &amp; Mobile</span></p>
+      <p>Data science undergraduate</p>
     </div>
     <div className="hero-main">
       <motion.div initial={{ opacity: 0, y: reduced ? 0 : 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8 }}>
         <p className="hero-availability"><span />Available for internships &amp; freelance projects</p>
-        <h1 className="reference-title"><span>From data</span><span>to useful</span><span className="hero-outline">software.</span></h1>
-        <p className="hero-summary">I turn data into predictions, automate workflows with AI, and build web and Android applications.</p>
+        <h1 className="reference-title"><span>I build AI</span>{' '}<span>tools people</span>{' '}<span className="hero-outline">can use.</span></h1>
+        <p className="hero-summary">I build document Q&amp;A tools, automate workflows with AI, and develop machine learning models.</p>
         <a className="hero-work-link" href="#works">View selected work <Arrow /></a>
       </motion.div>
     </div>

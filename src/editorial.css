@@ -277,3 +277,28 @@ a:focus-visible,button:focus-visible { outline:2px solid #999; outline-offset:5p
 .wordbuddy-tiles span:nth-child(even) { background:#cceee0; transform:translateY(12%) rotate(8deg); }
 .wordbuddy-tiles span:nth-child(3) { background:#ffd7db; }
 .project-cover-kafe-eman .project-cover-art img { object-position:center 42%; }
+
+/* Recruiter navigation and project evidence. */
+@media(min-width:1024px) {
+  .header .desktop-nav { display:flex; gap:26px; align-items:center; }
+  .header .desktop-nav a { font-size:13px; padding:12px 0; }
+  .header .header-email,.header .menu-toggle,.header .mobile-nav { display:none!important; }
+}
+.project-cover-framed .project-cover-art { inset:8% 5% 14%; }
+.project-cover-framed .project-cover-art img { border-radius:5px; }
+.project-cover .project-cover-label { bottom:16px; left:20px; }
+.project-cover-framed:after { background:linear-gradient(0deg,#0b141d88,transparent 22%); }
+.project-cover-ai-employee-revenue-command-center .project-cover-art img { padding:0; background:transparent; }
+.reference-footer .footer-links { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0; }
+.reference-footer .footer-links a { display:inline-flex; align-items:center; justify-content:space-between; gap:24px; min-height:48px; padding:14px 20px; border:1px solid #ffffff70; color:#fff; font-size:15px; font-weight:600; text-decoration:none; transition:background .2s,color .2s; }
+.reference-footer .footer-links a:hover,.reference-footer .footer-links a:focus-visible { background:#fff; color:#171c1e; border-color:#fff; }
+.reference-footer .footer-links svg { width:17px; height:17px; }
+@media(max-width:600px) {
+  .neon-hero .reference-portrait video.hero-neon-video { object-position:45% center; }
+  .reference-footer .footer-links { display:grid; grid-template-columns:1fr 1fr; }
+  .reference-footer .footer-links a { padding:13px; gap:12px; font-size:13px; }
+}
+
+.reference-footer .footer-links a:nth-child(-n+2) { background:#fff; color:#171c1e; border-color:#fff; }
+.reference-footer .footer-links a:nth-child(-n+2):hover { background:#ffd6bd; border-color:#ffd6bd; color:#171c1e; }
+.case-summary + .case-evidence { margin:24px 0; }

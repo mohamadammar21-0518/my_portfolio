@@ -10,7 +10,7 @@ import { capabilities, credentials, education, experience, profile, projects, qu
 const heroFocus = [
   { label: 'RAG applications', text: 'Document answers with hybrid retrieval, reranking, and page-level citations.', slug: 'docmind-ai' },
   { label: 'AI automation', text: 'Multi-agent workflows with policy checks and human review before action.', slug: 'ai-employee-revenue-command-center' },
-  { label: 'Web development', text: 'Kafe Eman pairs a responsive café website with customer ordering and branch administration.', slug: 'kafe-eman' },
+  { label: 'Web development', text: 'Kafe Eman combines a React storefront, Convex backend, customer accounts, and the Ask Eman AI chatbot, deployed on Cloudflare.', slug: 'kafe-eman' },
   { label: 'Mobile development', text: 'VancoTrack is a native Android app with reviewed on-device OCR, input validation, and PDF export.', slug: 'tdm-insight' },
   { label: 'Machine learning', text: 'The T20 Predictor uses XGBoost to estimate match-win probabilities and Streamlit to explore tournament scenarios.', slug: 't20-world-cup-ai' },
 ]
@@ -31,7 +31,7 @@ export default function App() {
   const [active, setActive] = useState('home')
   const [openFaq, setOpenFaq] = useState<number | null>(0)
   const [project, setProject] = useState<PortfolioProject | null>(projectFromHash)
-  const [projectCategory, setProjectCategory] = useState('All projects')
+  const [projectCategory, setProjectCategory] = useState('All Projects')
   const [copyStatus, setCopyStatus] = useState('')
   const menuButton = useRef<HTMLButtonElement>(null)
   const hero = useRef<HTMLElement>(null)
@@ -170,7 +170,7 @@ export default function App() {
         <div className="intro-grid">
           <img src="/images/editorial-portrait.jpeg" alt="Mohamad Ammar" loading="lazy" className="intro-photo" />
           <div>
-          <div className="editorial-bio"><p>I’m Mohamad Ammar, a Data Science undergraduate building AI tools, predictive models, and web and mobile applications. I’m open to internships and freelance projects where I can turn ideas into useful software.</p>
+          <div className="editorial-bio"><p>I’m Mohamad Ammar, a data science undergraduate building AI tools, predictive models, and web and mobile applications. I’m open to internships and freelance projects where I can turn ideas into useful software.</p>
             <div className="hero-links"><a className="button" href="#works">Explore my work <Arrow /></a><a className="editorial-cv" href="/documents/mohamad-ammar-cv.pdf" download="Mohamad-Ammar-CV.pdf">Download CV <ArrowDown /></a><a className="editorial-cv" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a></div>
           </div>          <div className="hero-focus">
             <div className="hero-focus-options" role="group" aria-label="Explore my project focus areas">{heroFocus.map((item, index) => <button key={item.label} type="button" aria-pressed={focusIndex === index} onClick={() => setFocusIndex(index)}>{item.label}</button>)}</div>
@@ -189,7 +189,7 @@ export default function App() {
         </Reveal>
 
         <div className="project-filters" role="group" aria-label="Filter projects by category">
-          {['All projects', 'Web & Mobile', 'AI & Automation', 'Data Science & ML'].map(category => (
+          {['All Projects', 'Web & Mobile', 'AI & Automation', 'Data Science & ML'].map(category => (
             <motion.button
               key={category}
               type="button"
@@ -197,15 +197,15 @@ export default function App() {
               aria-pressed={projectCategory === category}
               onClick={() => setProjectCategory(category)}
               whileTap={reducedMotion ? undefined : { scale: .97 }}
-            >{projectCategory === category && <motion.span className="filter-surface" layoutId="project-filter" transition={{ type: 'spring', stiffness: 340, damping: 32 }} />}{category === 'All projects' ? `${category} · ${projects.length}` : category}</motion.button>
+            >{projectCategory === category && <motion.span className="filter-surface" layoutId="project-filter" transition={{ type: 'spring', stiffness: 340, damping: 32 }} />}{category === 'All Projects' ? `${category} · ${projects.length}` : category}</motion.button>
           ))}
         </div>
 
         {/* Project grid — cards animate individually via stagger class */}
         <motion.div className="project-grid" layout>
           <AnimatePresence initial={false} mode="popLayout">
-          {projects.filter(item => projectCategory === 'All projects' || item.category === projectCategory).map((item, i) => (
-            <TiltCard key={item.slug} className={`project-tilt ${i < 3 && projectCategory === 'All projects' ? 'featured-project' : ''}`}>
+          {projects.filter(item => projectCategory === 'All Projects' || item.category === projectCategory).map((item, i) => (
+            <TiltCard key={item.slug} className={`project-tilt ${i < 3 && projectCategory === 'All Projects' ? 'featured-project' : ''}`}>
               <motion.a
                 className={`project-card ${item.slug}`}
                 layout="position"
@@ -238,7 +238,7 @@ export default function App() {
           <Reveal>
             <motion.article className="highlight recognition" whileHover={reducedMotion ? undefined : { y: -6 }} transition={{ type: 'spring', stiffness: 320, damping: 24 }}>
               <div className="highlight-mark" aria-hidden="true"><span>✳</span></div>
-              <h3>Hult Prize National Finalist</h3>
+              <h3>Hult Prize national finalist</h3>
               <p>Recognised with Team AquaSense at the Hult Prize AIU 2025/26 Inter-University Competition.</p>
               <div className="recognition-summary"><strong>AquaSense</strong><span>AI-assisted water analysis · Software Lead</span></div>
               <a className="recognition-certificate" href="/images/hult-prize-certificate.jpg" target="_blank" rel="noreferrer" aria-label="View full-size Hult Prize 2026 Malaysia National Competition certificate">
@@ -261,7 +261,7 @@ export default function App() {
           <Reveal delay={180}>
             <motion.article className="highlight snapshot" whileHover={reducedMotion ? undefined : { y: -6 }} transition={{ type: 'spring', stiffness: 320, damping: 24 }}>
               <h3>Building practical<br />AI solutions.</h3>
-              <motion.div className="stat-pill" whileHover={reducedMotion ? undefined : { x: 4 }}><span>Generative AI Intern · Codomax</span><span aria-hidden="true">✦</span></motion.div>
+              <motion.div className="stat-pill" whileHover={reducedMotion ? undefined : { x: 4 }}><span>Hult Prize national finalist · AquaSense</span><span aria-hidden="true">✦</span></motion.div>
               <motion.div className="stat-pill" whileHover={reducedMotion ? undefined : { x: 4 }}><span>AI, data &amp; full-stack projects</span><span aria-hidden="true">✦</span></motion.div>
               <motion.div className="stat-pill" whileHover={reducedMotion ? undefined : { x: 4 }}><span>FoTLI 2026 Silver Award · WordBuddy</span><span aria-hidden="true">✦</span></motion.div>
               <a href="#contact">Let's connect <Arrow /></a>
@@ -329,7 +329,7 @@ export default function App() {
                     <img key={`${image}-${index}`} src={`/images/${image}`} alt="" loading="lazy" style={{ '--image-index': index } as React.CSSProperties} />
                   ))}
                 </div>
-                <div className="tags">{item.tags.map(tag => <span key={tag}>{tag}</span>)}<span>+more</span></div>
+                <div className="tags">{item.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
               </motion.a>
             </Reveal>
           ))}
@@ -340,13 +340,13 @@ export default function App() {
               <span className="about-profile-label">A little about me</span>
               <div className="about-profile-photo"><img src="/images/portrait.jpeg" alt="Mohamad Ammar" loading="lazy" width="719" height="1080" /></div>
               <h3>Mohamad Ammar<span>Mohamad Hassan</span></h3>
-              <p>Data Science undergraduate<br />AIU · Malaysia</p>
+              <p>Data science undergraduate<br />AIU · Malaysia</p>
               <span className="about-profile-focus"><span aria-hidden="true">✦</span> Data Science, AI &amp; Software</span>
             </div>
             <div className="about-profile-story">
               <span className="about-profile-label">My approach</span>
               <h3>From data and models<br /><span>to practical applications.</span></h3>
-              <p>I study Data Science at Albukhary International University in Malaysia. I’m currently completing a virtual Generative AI internship with Codomax Digital Solutions and building practical AI applications.</p>
+              <p>I study data science at Albukhary International University in Malaysia. Building software alongside my studies has taught me to test assumptions, make decisions visible, and design interfaces around the people using them.</p>
               <p>My projects range from predictive models and document Q&amp;A to voice-driven CRM tools and native Android applications. I focus on clear interfaces, careful validation, and human review where decisions need oversight.</p>
               <div className="about-profile-facts">
                 <div><strong>3.80 <small>/ 4.00</small></strong><span>Current CGPA</span></div>
@@ -414,7 +414,7 @@ export default function App() {
           <Reveal className="contact-intro">
             <p className="section-label">Have an opportunity?</p>
             <h2>Let’s build<br /><span>something useful.</span></h2>
-            <p className="contact-description">I’m seeking internships in AI engineering, data science, machine learning, web development, and mobile development. I’m also available for freelance applications and automation projects. Get in touch to discuss a role or your project.</p>
+            <p className="contact-description">Have an internship opportunity or a project in mind? Send me a brief overview of the role, problem, or idea you’d like to explore.</p>
             <Magnetic><a className="button" href={`mailto:${profile.email}`}>Discuss an opportunity <Arrow /></a></Magnetic>
             <div className="contact-direct-links">
               <Magnetic strength={10}><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a></Magnetic>
@@ -467,9 +467,10 @@ export default function App() {
         <a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow /></a>
         <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
         <a href={`mailto:${profile.email}`}>Email <Arrow /></a>
+        <a href="/documents/mohamad-ammar-cv.pdf" download="Mohamad-Ammar-CV.pdf">Download CV <ArrowDown /></a>
         <a href="#home">Back to top <ArrowDown /></a>
       </div>
-      <p>© {new Date().getFullYear()} {profile.fullName}. Data Science, AI &amp; Software · Data Science at AIU.</p>
+      <p>© {new Date().getFullYear()} {profile.fullName}. Data Science, AI &amp; Software Development.</p>
     </footer>
 
     <ProjectDetail project={project} onClose={closeProject} onSelect={openProject} />

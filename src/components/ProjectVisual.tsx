@@ -12,6 +12,7 @@ export function projectVisualCaption(project: PortfolioProject) {
 }
 
 const coverScreens: Record<string, string> = {
+  'ai-employee-revenue-command-center': 'ai-employee-command-center.png',
   'student-success-ai': 'student-success-dashboard-redacted.jpg',
   'docmind-ai': 'docmind-chat-upload.png',
   'tdm-insight': 'vancotrack-input-workflow.jpg',
@@ -33,8 +34,6 @@ export default function ProjectVisual({ project, eager = false }: { project: Por
     </div>
     <div className="project-cover-label">
       <span>{project.category}</span>
-      <strong>{project.displayName}</strong>
-      <small>{project.tags.slice(0, 2).join(' / ')}</small>
     </div>
   </div>
 }
