@@ -148,7 +148,7 @@ export const projects = [
     ],
     problem: 'Accessible water monitoring needs practical analysis and resilient field communication.',
     contribution: 'Leading software development for AI-assisted colorimetric analysis and planning LoRaMesh communication.',
-    outcome: 'Hult Prize national-finalist team; currently conducting research and preparing a research paper.',
+    outcome: 'Hult Prize national-finalist team. I co-authored a manuscript on a low-cost spar-buoy platform for heavy-metal screening in water (manuscript in preparation).',
     highlight: 'Software Lead · Hult Prize finalist',
  category: 'Data Science & ML',
     status: 'Software Lead · Hult Prize National Finalist', date: '2025–Present', repoUrl: 'https://github.com/mohamadammar21-0518/AquaSense', liveUrl: null,
