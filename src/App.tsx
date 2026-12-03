@@ -189,7 +189,7 @@ export default function App() {
         </Reveal>
 
         <div className="project-filters" role="group" aria-label="Filter projects by category">
-          {['All Projects', 'Web & Mobile', 'AI & Automation', 'Data Science & ML'].map(category => (
+          {['All Projects', 'AI & Automation', 'Data Science & ML', 'Web & Mobile'].map(category => (
             <motion.button
               key={category}
               type="button"
