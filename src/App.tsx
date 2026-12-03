@@ -8,11 +8,11 @@ import ProjectVisual from './components/ProjectVisual'
 import { capabilities, credentials, education, experience, profile, projects, questions } from './content'
 
 const heroFocus = [
-  { label: 'RAG applications', text: 'Document answers with hybrid retrieval, reranking, and page-level citations.', slug: 'docmind-ai' },
-  { label: 'AI automation', text: 'Multi-agent workflows with policy checks and human review before action.', slug: 'ai-employee-revenue-command-center' },
-  { label: 'Web development', text: 'Kafe Eman combines a React storefront, Convex backend, customer accounts, and the Ask Eman AI chatbot, deployed on Cloudflare.', slug: 'kafe-eman' },
-  { label: 'Mobile development', text: 'VancoTrack is a native Android app with reviewed on-device OCR, input validation, and PDF export.', slug: 'tdm-insight' },
-  { label: 'Machine learning', text: 'The T20 Predictor uses XGBoost to estimate match-win probabilities and Streamlit to explore tournament scenarios.', slug: 't20-world-cup-ai' },
+  { label: 'Document Q&A', text: 'DocMind AI answers questions across PDFs and shows the pages it used. It combines keyword and semantic search, then reranks the results.', slug: 'docmind-ai' },
+  { label: 'AI Automation', text: 'The AI Employee coordinates agents for lead matching and outreach, with consent checks and human review when a case is unclear.', slug: 'ai-employee-revenue-command-center' },
+  { label: 'Applied Machine Learning', text: 'The T20 Predictor uses XGBoost to estimate match-win probabilities and a Streamlit dashboard to explore tournament scenarios.', slug: 't20-world-cup-ai' },
+  { label: 'Web Development', text: 'Kafe Eman brings branch menus, ordering, customer accounts, and an AI assistant together in a React web app.', slug: 'kafe-eman' },
+  { label: 'Android Development', text: 'TDM Insight reads text on-device with OCR, lets users review it, and supports PDF export.', slug: 'tdm-insight' },
 ]
 
 const navigation = [['Work', 'works'], ['Design', 'design'], ['About', 'about'], ['Journey', 'journey'], ['Contact', 'contact']]
