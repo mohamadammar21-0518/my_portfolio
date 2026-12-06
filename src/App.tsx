@@ -282,7 +282,7 @@ export default function App() {
         <div className="design-gallery">
           <Reveal className="design-feature design-feature-wide">
             <a href="#project/docmind-ai" onClick={event => { event.preventDefault(); openProject(projects.find(item => item.slug === 'docmind-ai')!) }} aria-label="Explore DocMind AI project details">
-              <div className="design-image design-image-docmind"><img src="/images/project-gallery/docmind-chat-upload.png" alt="DocMind AI document chat interface with clear upload and suggested question actions" loading="lazy" /></div>
+              <div className="design-image design-image-docmind"><img src="/images/project-gallery/docmind-live-home.png" alt="Current DocMind landing page with suggested questions" loading="lazy" /></div>
               <div className="design-feature-copy"><span>01 / DOCUMENT INTELLIGENCE</span><h3>Make the next step obvious.</h3><p>DocMind AI brings document upload, suggested prompts, and source-grounded answers into one focused workspace.</p><span className="design-feature-link">View project <Arrow /></span></div>
             </a>
           </Reveal>

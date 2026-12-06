@@ -14,9 +14,9 @@ export const projects = [
     name: 'DocMind AI · Document Q&A', slug: 'docmind-ai',
     displayName: 'DocMind AI',
     gallery: [
-      { image: 'docmind-ragas-evaluation.png', alt: 'DocMind AI retrieval evaluation screen with faithfulness, answer relevance, and context precision metrics', caption: 'RAGAS retrieval evaluation' },
-      { image: 'docmind-insights-dashboard.png', alt: 'DocMind AI insights dashboard showing indexed document and retrieval pipeline details', caption: 'Document insights and retrieval pipeline' },
-      { image: 'docmind-chat-upload.png', alt: 'DocMind AI chat screen prompting the user to upload a PDF', caption: 'Document Q&A workspace' },
+      { image: 'docmind-live-home.png', alt: 'DocMind public landing page with suggested prompts', caption: 'Public demo overview' },
+      { image: 'docmind-live-citations.png', alt: 'DocMind public walkthrough explaining page citations and source snippets', caption: 'Public walkthrough: source citations' },
+      { image: 'docmind-live-upload.png', alt: 'DocMind public walkthrough explaining the PDF upload and Q&A flow', caption: 'Public walkthrough: PDF upload' },
     ],
     problem: 'Readers need answers traceable to the source passages across uploaded PDFs.',
     contribution: 'Built the RAG app with hybrid retrieval, reranking, streaming, and voice features, and deployed it on AWS EC2 using Docker.',
@@ -25,7 +25,7 @@ export const projects = [
  category: 'AI & Automation',
     status: 'Selected project', date: 'Feb–Mar 2026',
     repoUrl: 'https://github.com/mohamadammar21-0518/DocMind-AI', liveUrl: 'https://3.26.155.209/',
-    tags: ['RAG', 'FastAPI', 'LangChain', 'ChromaDB', 'AWS EC2', 'Docker'], image: 'docmind.png', alt: 'Original DocMind AI project logo',
+    tags: ['RAG', 'FastAPI', 'LangChain', 'ChromaDB', 'AWS EC2', 'Docker'], image: 'docmind-live-logo.png', alt: 'DocMind AI logo',
     description: 'A deployed document Q&A application that turns uploaded PDFs into a searchable, conversational knowledge source.',
     overview: 'The full-stack RAG system answers questions about one or more PDFs with page-level citations, confidence scores, and streaming responses. Its hybrid retrieval pipeline combines BM25 keyword search (40%) and ChromaDB vector similarity (60%), followed by LLM reranking. Retrieval quality was evaluated with RAGAS; the app also includes voice input and text-to-speech.',
     focus: 'Retrieval-augmented generation, source citations, and retrieval evaluation',
@@ -183,12 +183,12 @@ export const projects = [
 ]
 
 export const capabilities = [
-  { title: 'Programming', description: 'Python, SQL, C, Kotlin, TypeScript, and JavaScript for data, application, and mobile development.', tags: ['Python', 'SQL', 'Kotlin', 'TypeScript', 'JavaScript', 'C', 'HTML', 'CSS'], glyph: '⌘', images: ['t20-predictor-photo.jpg', 'tdm-app.jpg', 'docmind.png'] },
-  { title: 'Data & Machine Learning', description: 'From data processing and feature engineering through model development, evaluation, and clear visual analysis.', tags: ['pandas', 'NumPy', 'Matplotlib', 'XGBoost', 'scikit-learn', 'PLS regression', 'Model evaluation'], glyph: '✳', images: ['t20-predictor-photo.jpg', 'docmind.png', 'supervity.png'] },
-  { title: 'AI Systems', description: 'Building retrieval and language-model applications with hybrid search, multi-agent workflows, voice AI, and human review.', tags: ['RAG', 'BM25', 'LangChain', 'Sentence Transformers', 'Multi-agent', 'Human-in-the-loop'], glyph: '✦', images: ['docmind.png', 'localvoice-photo.jpg', 'supervity.png'] },
+  { title: 'Programming', description: 'Python, SQL, C, Kotlin, TypeScript, and JavaScript for data, application, and mobile development.', tags: ['Python', 'SQL', 'Kotlin', 'TypeScript', 'JavaScript', 'C', 'HTML', 'CSS'], glyph: '⌘', images: ['t20-predictor-photo.jpg', 'tdm-app.jpg', 'docmind-live-logo.png'] },
+  { title: 'Data & Machine Learning', description: 'From data processing and feature engineering through model development, evaluation, and clear visual analysis.', tags: ['pandas', 'NumPy', 'Matplotlib', 'XGBoost', 'scikit-learn', 'PLS regression', 'Model evaluation'], glyph: '✳', images: ['t20-predictor-photo.jpg', 'docmind-live-logo.png', 'supervity.png'] },
+  { title: 'AI Systems', description: 'Building retrieval and language-model applications with hybrid search, multi-agent workflows, voice AI, and human review.', tags: ['RAG', 'BM25', 'LangChain', 'Sentence Transformers', 'Multi-agent', 'Human-in-the-loop'], glyph: '✦', images: ['docmind-live-logo.png', 'localvoice-photo.jpg', 'supervity.png'] },
   { title: 'Web & Backend', description: 'Creating full-stack products and APIs with modern React frameworks, typed services, and backend systems.', tags: ['React', 'Vite', 'Next.js', 'FastAPI', 'Django REST', 'Node.js', 'Express', 'MERN'], glyph: '↗', images: ['t20-predictor-photo.jpg', 'localvoice-photo.jpg', 'supervity.png'] },
-  { title: 'Vision & Mobile', description: 'Computer vision, vehicle detection and traffic simulation with YOLOv8, OpenCV, and SUMO, alongside native Android interfaces and on-device OCR.', tags: ['Jetpack Compose', 'MVVM', 'CameraX', 'ML Kit OCR', 'OpenCV', 'YOLOv8', 'SUMO'], glyph: '▣', images: ['tdm-app.jpg', 'docmind.png', 'docmind.png'] },
-  { title: 'Data & Cloud', description: 'Relational and vector data stores, containerized applications, and cloud deployment foundations.', tags: ['PostgreSQL', 'MySQL', 'SQLite', 'ChromaDB', 'Google Cloud Run', 'Docker', 'SQLAlchemy'], glyph: '☁', images: ['docmind.png', 'supervity.png', 'docmind.png'] },
+  { title: 'Vision & Mobile', description: 'Computer vision, vehicle detection and traffic simulation with YOLOv8, OpenCV, and SUMO, alongside native Android interfaces and on-device OCR.', tags: ['Jetpack Compose', 'MVVM', 'CameraX', 'ML Kit OCR', 'OpenCV', 'YOLOv8', 'SUMO'], glyph: '▣', images: ['tdm-app.jpg', 'docmind-live-logo.png', 'docmind-live-logo.png'] },
+  { title: 'Data & Cloud', description: 'Relational and vector data stores, containerized applications, and cloud deployment foundations.', tags: ['PostgreSQL', 'MySQL', 'SQLite', 'ChromaDB', 'Google Cloud Run', 'Docker', 'SQLAlchemy'], glyph: '☁', images: ['docmind-live-logo.png', 'supervity.png', 'docmind-live-logo.png'] },
 ]
 
 export const education = [
