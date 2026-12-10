@@ -6,7 +6,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mohamad-ammar-898825338/',
   github: 'https://github.com/mohamadammar21-0518',
   location: 'Malaysia',
-  cgpa: '3.80 / 4.00',
+  cgpa: '3.78 / 4.00',
 }
 
 export const projects = [
@@ -27,7 +27,7 @@ export const projects = [
     repoUrl: 'https://github.com/mohamadammar21-0518/DocMind-AI', liveUrl: 'https://3.26.155.209/',
     tags: ['RAG', 'FastAPI', 'LangChain', 'ChromaDB', 'AWS EC2', 'Docker'], image: 'docmind-live-logo.png', alt: 'DocMind AI logo',
     description: 'A deployed document Q&A application that turns uploaded PDFs into a searchable, conversational knowledge source.',
-    overview: 'The full-stack RAG system answers questions about one or more PDFs with page-level citations, confidence scores, and streaming responses. Its hybrid retrieval pipeline combines BM25 keyword search (40%) and ChromaDB vector similarity (60%), followed by LLM reranking. Retrieval quality was evaluated with RAGAS; the app also includes voice input and text-to-speech.',
+    overview: 'The full-stack RAG system answers questions about one or more PDFs with page-level citations, confidence scores, and streaming responses. Its hybrid retrieval pipeline combines BM25 keyword search (40%) and ChromaDB vector similarity (60%), followed by LLM reranking. Faithfulness, answer relevancy, and context precision were evaluated with RAGAS; the app also includes voice input and text-to-speech.',
     focus: 'Retrieval-augmented generation, source citations, and retrieval evaluation',
   },
   {
@@ -71,18 +71,35 @@ export const projects = [
     focus: 'Native Android development, on-device OCR, and transparent calculation workflows',
   },
   {
+    name: 'GhostTrace · AI-Assisted Data Deletion Assurance', slug: 'ghosttrace',
+    displayName: 'GhostTrace',
+    gallery: [],
+    problem: 'Data deletion requests need an auditable record of what was removed and what still needs review.',
+    contribution: 'Built a deletion-verification system combining deterministic policies, identity resolution, time-stamped evidence, and constrained LLM classification.',
+    outcome: 'On the public challenge evaluation, classified 32 of 32 deletion statuses correctly and achieved 98.7% remediation-step F1.',
+    highlight: 'Public challenge evaluation · Data deletion verification',
+    category: 'AI & Automation',
+    status: 'HackerRank Orchestrate challenge', date: '2026',
+    repoUrl: 'https://github.com/mohamadammar21-0518/GhostTrace', liveUrl: null,
+    tags: ['Python', 'FastAPI', 'Gemini', 'Groq', 'PostgreSQL', 'Docker'],
+    image: 'ghosttrace-demo.png', alt: 'GhostTrace project demo',
+    description: 'An AI-assisted tool for verifying data deletion, documenting evidence, and routing remediation for approval.',
+    overview: 'GhostTrace links records to identities, checks deletion evidence over time, and identifies cases where deleted records reappear. The workflow retains an audit trail and requires human approval before remediation.',
+    focus: 'Auditable deletion verification and human-approved remediation',
+  },
+  {
     name: 'LocalVoice CRM', slug: 'localvoice-crm',
     displayName: 'LocalVoice CRM',
     gallery: [],
     problem: 'Voice-driven CRM updates need privacy and review before changing records.',
-    contribution: 'Built a local voice pipeline with Faster Whisper, a local LLM, and Piper TTS; proposed CRM actions require confirmation before database updates.',
+    contribution: 'Built a bilingual English and Malay voice pipeline with local LLM inference, Vosk, Faster Whisper, and Piper TTS. CRM writes require human approval.',
     outcome: 'A local assistant retrieves CRM records and turns spoken requests into reviewable actions.',
     highlight: 'Local voice AI · Human confirmation',
  category: 'AI & Automation',
     status: 'Selected project', date: 'Jun–Aug 2026', repoUrl: 'https://github.com/mohamadammar21-0518/LocalVoice_CRM', liveUrl: null,
-    tags: ['React', 'Node.js', 'MySQL', 'Faster Whisper', 'Piper TTS'], image: 'localvoice-photo.jpg', alt: 'LocalVoice CRM voice workflow illustration',
+    tags: ['Python', 'TypeScript', 'Ollama', 'Vosk', 'Faster Whisper', 'Piper TTS', 'MySQL'], image: 'localvoice-photo.jpg', alt: 'LocalVoice CRM voice workflow illustration',
     description: 'A privacy-first, self-hosted CRM that turns spoken instructions into reviewable proposed actions.',
-    overview: 'Built with React, Node.js, and MySQL, the local voice pipeline uses Faster Whisper for speech-to-text, a local LLM for intent, and Piper for spoken replies. It retrieves CRM records and converts spoken requests into structured proposed actions. Every database update requires human confirmation.',
+    overview: 'The local-first CRM copilot combines streaming Vosk transcription, Faster Whisper, local LLM inference with Ollama, and Piper speech synthesis. It integrates with Salesforce and HubSpot, requires human approval before writes, and tracks p50, p95, and p99 latency.',
     focus: 'Local voice AI, privacy-first architecture, and approval before data changes',
   },
   {
@@ -147,8 +164,8 @@ export const projects = [
       { image: 'aquasense-device-concept.jpg', alt: 'Annotated concept render of a water monitoring device with LoRaMesh antenna, Raspberry Pi, camera, and colorimetric strip', caption: 'Water monitoring device concept' },
     ],
     problem: 'Accessible water monitoring needs practical analysis and resilient field communication.',
-    contribution: 'Leading software development for AI-assisted colorimetric analysis and planning LoRaMesh communication.',
-    outcome: 'Hult Prize national-finalist team. I co-authored a manuscript on a low-cost spar-buoy platform for heavy-metal screening in water (manuscript in preparation).',
+    contribution: 'Led image-based ML experiments on simulated data, comparing Random Forest, XGBoost, and SVR using RGB, HSV, and LAB features.',
+    outcome: 'First runner-up at AIU\'s Hult Prize 2025/26 and a national finalist. Co-authored a research manuscript on a low-cost buoy for heavy-metal screening in water.',
     highlight: 'Software Lead · Hult Prize finalist',
  category: 'Data Science & ML',
     status: 'Software Lead · Hult Prize National Finalist', date: '2025–Present', repoUrl: 'https://github.com/mohamadammar21-0518/AquaSense', liveUrl: null,
@@ -192,8 +209,8 @@ export const capabilities = [
 ]
 
 export const education = [
-  { title: 'Bachelor of Data Science', institution: 'Albukhary International University (AIU) · Malaysia', date: 'Oct 2024 – Oct 2027', detail: 'Current CGPA: 3.80 / 4.00. Relevant coursework includes Machine Learning, Data Structures and Algorithms, Database Management Systems, Big Data, Internet of Things, Software Engineering, Cloud Computing, Probability and Statistics, Mobile Development, and Data Mining.' },
-  { title: 'Foundation in Computing', institution: 'Albukhary International University (AIU) · Malaysia', date: 'Oct 2023 – Oct 2024', detail: 'CGPA: 3.63 / 4.00. Built the computing foundation leading into undergraduate data science and software development.' },
+  { title: 'Bachelor in Data Science (Hons)', institution: 'Albukhary International University (AIU) · Malaysia', date: 'Oct 2024 – Oct 2027', detail: 'Current CGPA: 3.78 / 4.00. Relevant coursework includes Machine Learning, Data Structures and Algorithms, Database Management Systems, Big Data, Internet of Things, Software Engineering, Cloud Computing, Probability and Statistics, Mobile Development, and Data Mining.' },
+  { title: 'Foundation in Computing', institution: 'Albukhary International University (AIU) · Malaysia', date: 'Oct 2023 – Oct 2024', detail: 'CGPA: 3.54 / 4.00. Built the computing foundation leading into undergraduate data science and software development.' },
 ]
 
 export const experience = [
@@ -212,8 +229,8 @@ export const credentials = {
 }
 
 export const questions = [
-  ['Are you available for internships or freelance work?', 'Yes. I am seeking internships in AI engineering, data science, machine learning, web development, and mobile development. I also welcome freelance software and automation projects.'],
-  ['What are you studying?', 'I am completing a Bachelor of Data Science at Albukhary International University (AIU), Malaysia, expected to graduate in October 2027.'],
+  ['Are you available for internships or freelance work?', 'Yes. I am available from March 2027 for on-site or remote internships, with a focus on AI engineering, automation, data science, and machine learning. I also welcome freelance software and automation projects.'],
+  ['What are you studying?', 'I am completing a Bachelor in Data Science (Hons) at Albukhary International University (AIU), Malaysia, expected to graduate in October 2027.'],
   ['What are you building now?', 'My ongoing work includes an academic early-warning system for my final-year project, AquaSense water-quality analysis, and GhostTrace deletion auditing.'],
   ['What areas do you build in?', 'I work across data science, machine learning, AI automation, and web and mobile development. My projects include predictive models, document retrieval, voice assistants, database-backed web applications, and Android tools.'],
   ['How do you approach responsible AI?', 'I build in clear explanations and human review. For example, GhostTrace uses evidence-based verification, and my AI Employee workflows include policy checks and human review.'],

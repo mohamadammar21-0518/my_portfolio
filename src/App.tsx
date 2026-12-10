@@ -170,7 +170,7 @@ export default function App() {
         <div className="intro-grid">
           <img src="/images/editorial-portrait.jpeg" alt="Mohamad Ammar" loading="lazy" className="intro-photo" />
           <div>
-          <div className="editorial-bio"><p>I’m Mohamad Ammar, a data science undergraduate building AI tools, predictive models, and web and mobile applications. I’m open to internships and freelance projects where I can turn ideas into useful software.</p>
+          <div className="editorial-bio"><p>I’m Mohamad Ammar, a data science undergraduate building AI tools, predictive models, and web and mobile applications. I’m available for on-site or remote internships from March 2027, and I’m open to freelance projects.</p>
             <div className="hero-links"><a className="button" href="#works">Explore my work <Arrow /></a><a className="editorial-cv" href="/documents/mohamad-ammar-cv.pdf" download="Mohamad-Ammar-CV.pdf">Download CV <ArrowDown /></a><a className="editorial-cv" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a></div>
           </div>          <div className="hero-focus">
             <div className="hero-focus-options" role="group" aria-label="Explore my project focus areas">{heroFocus.map((item, index) => <button key={item.label} type="button" aria-pressed={focusIndex === index} onClick={() => setFocusIndex(index)}>{item.label}</button>)}</div>
@@ -349,7 +349,7 @@ export default function App() {
               <p>I study data science at Albukhary International University in Malaysia. Building software alongside my studies has taught me to test assumptions, make decisions visible, and design interfaces around the people using them.</p>
               <p>My projects range from predictive models and document Q&amp;A to voice-driven CRM tools and native Android applications. I focus on clear interfaces, careful validation, and human review where decisions need oversight.</p>
               <div className="about-profile-facts">
-                <div><strong>3.80 <small>/ 4.00</small></strong><span>Current CGPA</span></div>
+                <div><strong>3.78 <small>/ 4.00</small></strong><span>Current CGPA</span></div>
                 <div><strong>Oct 2027</strong><span>Expected graduation</span></div>
                 <div><strong>Data + Apps</strong><span>Models, APIs &amp; interfaces</span></div>
               </div>
